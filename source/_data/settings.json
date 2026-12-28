@@ -1,0 +1,44 @@
+[
+  {
+    "id": "fantasy",
+    "name": "Fantasy",
+    "icon": "🐉",
+    "base": "",
+    "background": "https://media.dndbeyond.com/compendium-images/phb/MKDHZ1nxSXDDLOw2/phb-2024-cover.jpeg",
+    "nav": [
+      {
+        "name": "Essentials",
+        "links": [
+          { "name": "📝 Code of Conduct", "url": "/code-of-conduct/" },
+          { "name": "📜 Rules", "url": "/rules/" },
+          { "name": "🔄 The Gameplay Loop", "url": "/the-gameplay-loop/" }
+        ]
+      },
+      {
+        "name": "Extras",
+        "links": [{ "name": "⚗️ Alchemy", "url": "/alchemy/" }]
+      }
+    ]
+  },
+  {
+    "id": "paradise",
+    "name": "Paradise",
+    "icon": "🛰️",
+    "base": "/paradise",
+    "background": "/_assets/images/paradise-station.jpg",
+    "nav": [
+      {
+        "name": "Essentials",
+        "links": [
+          { "name": "📝 Code of Conduct", "url": "/paradise/code-of-conduct/" },
+          { "name": "📜 Rules", "url": "/paradise/rules/" },
+          { "name": "🔄 The Gameplay Loop", "url": "/paradise/the-gameplay-loop/" }
+        ]
+      },
+      {
+        "name": "Setting Rules",
+        "links": [{ "name": "🛡️ Shields", "url": "/paradise/shields/" }]
+      }
+    ]
+  }
+]

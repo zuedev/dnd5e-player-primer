@@ -1,5 +1,12 @@
+{%- comment -%} work out which setting this page belongs to from its URL {%- endcomment -%}
+{%- assign url_parts = page.url | split: "/" -%}
+{%- assign current = settings[0] -%}
+{%- for s in settings -%}
+  {%- if s.id == url_parts[1] -%}{%- assign current = s -%}{%- endif -%}
+{%- endfor -%}
+{%- assign public_url = page.url | replace: "/README/", "/" -%}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-setting="{{ current.id }}">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -25,22 +32,13 @@
     {% if og_image %}
       <meta property="og:image" content="{{ og_image }}" />
     {% else %}
-      {% if page.url == "/README/" %}
-        <meta property="og:image" content="https://v1.screenshot.11ty.dev/{{
-        'https://zuedev.github.io/dnd5e-player-primer/' | url_encode }}/opengraph/" />
-      {% else %}
-        <meta property="og:image" content="https://v1.screenshot.11ty.dev/{{
-        'https://zuedev.github.io/dnd5e-player-primer' | url_encode }}{{page.url | url_encode }}/opengraph/" />
-      {% endif %}
+      <meta property="og:image" content="https://v1.screenshot.11ty.dev/{{
+      'https://zuedev.github.io/dnd5e-player-primer' | append: public_url | url_encode }}/opengraph/" />
     {% endif %}
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_GB" />
     <meta property="og:site_name" content="D&D Player Primer" />
-    {% if page.url == "/README/" %}
-      <meta property="og:url" content="https://zuedev.github.io/dnd5e-player-primer/" />
-    {% else %}
-      <meta property="og:url" content="https://zuedev.github.io/dnd5e-player-primer{{ page.url }}" />
-    {% endif %}
+    <meta property="og:url" content="https://zuedev.github.io/dnd5e-player-primer{{ public_url }}" />
 
     <!-- twitter card -->
     <meta property="twitter:card" content="summary_large_image" />
@@ -52,6 +50,14 @@
 
       /* import MonaspiceXe (Monaspace Xenon) */
       @import url("https://cdn.jsdelivr.net/gh/mshaugh/nerdfont-webfonts@v3.3.0/build/monaspicexe-nerd-font.css");
+
+      {% if current.id == "paradise" %}
+        /* import Michroma (headings) and IBM Plex Mono (text) */
+        @import url("https://cdn.jsdelivr.net/npm/@fontsource/michroma@5.3.1/400.css");
+        @import url("https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5.3.2/400.css");
+        @import url("https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5.3.2/400-italic.css");
+        @import url("https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@5.3.2/700.css");
+      {% endif %}
 
       /* set default font */
       html {
@@ -92,7 +98,7 @@
 
       /* default background */
       html {
-        background-image: url('{{ background_image | default: "https://media.dndbeyond.com/compendium-images/phb/MKDHZ1nxSXDDLOw2/phb-2024-cover.jpeg" }}');
+        background-image: url('{{ background_image | default: current.background | url }}');
         background-repeat: no-repeat;
         background-size: cover;
         background-attachment: fixed;
@@ -211,25 +217,122 @@
         flex-direction: column;
         gap: 1rem;
       }
+
+      /* setting switcher */
+      nav.settings {
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.5rem 1rem;
+        border-bottom: 1px solid #444;
+      }
+
+      nav.settings a {
+        padding: 0.25rem 1rem;
+        border: 1px solid transparent;
+      }
+
+      nav.settings a[aria-current] {
+        background-color: white;
+        color: black;
+      }
+
+      /* paradise theme */
+      [data-setting="paradise"] {
+        background-color: #0b0908;
+        color-scheme: dark;
+        font-family: "IBM Plex Mono", monospace;
+        font-feature-settings: normal;
+        font-variation-settings: normal;
+        text-align: left;
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        nav {
+          font-family: "Michroma", sans-serif;
+          font-weight: 400;
+        }
+
+        h1 {
+          font-size: 1.6rem;
+          text-transform: uppercase;
+        }
+
+        h2 {
+          font-size: 1.2rem;
+        }
+
+        h3,
+        h4,
+        h5 {
+          font-size: 1rem;
+        }
+
+        nav {
+          font-size: 0.8rem;
+        }
+
+        main {
+          background-color: #15110f;
+          background-image: none;
+          color: #e9dfd2;
+        }
+
+        main a,
+        main a:visited {
+          color: #7fd6d0;
+        }
+
+        th,
+        td {
+          border-color: #5a4a42;
+        }
+
+        th {
+          background-color: #b3202a;
+        }
+
+        tr {
+          background-color: #1d1815;
+        }
+
+        tr:nth-child(even) {
+          background-color: #26201c;
+        }
+
+        nav.settings a[aria-current] {
+          background-color: #b3202a;
+          color: white;
+        }
+      }
     </style>
   </head>
   <body>
-    <nav>
-      <a href="/">Home</a>
-      <div class="dropdown">
-        <span>Essentials</span>
-        <div>
-          <a href="/code-of-conduct/">📝 Code of Conduct</a>
-          <a href="/rules/">📜 Rules</a>
-          <a href="/the-gameplay-loop/">🔄 The Gameplay Loop</a>
+    <nav class="settings" aria-label="Setting">
+      {% for s in settings %}
+        {%- comment -%} shared pages switch to their twin, everything else to the setting's home {%- endcomment -%}
+        {% if shared %}
+          {% assign target = s.base | append: "/" | append: page.fileSlug | append: "/" %}
+        {% else %}
+          {% assign target = s.base | append: "/" %}
+        {% endif %}
+        <a href="{{ target }}"{% if s.id == current.id %} aria-current="true"{% endif %}>{{ s.icon }} {{ s.name }}</a>
+      {% endfor %}
+    </nav>
+    <nav aria-label="Pages">
+      <a href="{{ current.base }}/">Home</a>
+      {% for group in current.nav %}
+        <div class="dropdown">
+          <span>{{ group.name }}</span>
+          <div>
+            {% for link in group.links %}
+              <a href="{{ link.url }}">{{ link.name }}</a>
+            {% endfor %}
+          </div>
         </div>
-      </div>
-      <div class="dropdown">
-        <span>Extras</span>
-        <div>
-          <a href="/alchemy/">⚗️ Alchemy</a>
-        </div>
-      </div>
+      {% endfor %}
     </nav>
     <main>{{ content }}</main>
   </body>
@@ -242,9 +345,17 @@
       securityLevel: "loose",
       theme: "base",
       themeVariables: {
-        primaryColor: "black",
-        primaryBorderColor: "black",
-        primaryTextColor: "white",
+        {% if current.id == "paradise" %}
+          primaryColor: "#b3202a",
+          primaryBorderColor: "#b3202a",
+          primaryTextColor: "white",
+          lineColor: "#e9dfd2",
+          edgeLabelBackground: "#26201c",
+        {% else %}
+          primaryColor: "black",
+          primaryBorderColor: "black",
+          primaryTextColor: "white",
+        {% endif %}
       },
     });
     

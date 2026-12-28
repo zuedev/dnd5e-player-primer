@@ -1,3 +1,13 @@
+---
+# shared page: built once for each setting in _data/settings.json
+shared: true
+pagination:
+  data: settings
+  size: 1
+  alias: setting
+permalink: "{{ setting.base }}/{{ page.fileSlug }}/"
+---
+
 # 📝 Code of Conduct
 
 All players are expected to adhere to the following code of conduct during sessions:
