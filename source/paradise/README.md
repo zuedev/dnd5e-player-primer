@@ -24,5 +24,6 @@ Paradise still runs on D&D 5th Edition, so the usual [📜 Rules](/paradise/rule
 
 - **[🛡️ Shields](/paradise/shields/):** what your hit points represent, and how to survive a charge into gunfire.
 - **[📡 The Signal](/paradise/the-signal/):** what spells are, and how your character casts them.
+- **[🚀 The Ship](/paradise/the-ship/):** the home you share, and how to keep it running.
 
 Where a setting rule and a usual rule disagree, the setting rule wins.
