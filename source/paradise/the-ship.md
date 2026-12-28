@@ -41,11 +41,11 @@ As the party levels up, you can specialise the ship. **Specialisations stack**, 
 | Party level | Specialisations | Cost of the new one      |
 | :---------: | :-------------: | ------------------------ |
 |      5      |        1        | Free                     |
-|      7      |        2        | Salvage worth 1,000 gp   |
-|      9      |        3        | Salvage worth 2,000 gp   |
-|     11      |        4        | Salvage worth 3,000 gp   |
-|     13      |        5        | Salvage worth 4,000 gp   |
-|     15      |        6        | Salvage worth 5,000 gp   |
+|      7      |        2        | 1 Rare item              |
+|      9      |        3        | 2 Rare items             |
+|     11      |        4        | 3 Rare items             |
+|     13      |        5        | 4 Rare items             |
+|     15      |        6        | 5 Rare items             |
 |     17      |       All       | [Mothership](#mothership) |
 
 The level is the earliest you can add it. You can always wait, and save up.
@@ -68,7 +68,7 @@ _Mostly gun, with some corridors._
 
 _Cutters, cranes, and no questions._
 
-- **Benefit:** salvage you bring back from wrecks and ruins is worth a quarter more.
+- **Benefit:** once per Bastion turn, one thing you bring back from a wreck or ruin counts as one [grade](/paradise/barter/) higher.
 - **Catch:** everyone knows you're carrying something. A ship event roll of 3 is also Boarders.
 
 ### Listener
@@ -123,7 +123,9 @@ Power cells can be found, traded for, or taken from something that no longer nee
 
 ## Salvage
 
-Adding or enlarging facilities costs **salvage** instead of gold: scrap, parts, and machinery worth the same amount. The best way to get it is to go and find it.
+Adding or enlarging facilities costs **salvage** instead of gold: parts and machinery that the ship can use. Pay **1 Rare item for every 500 gp** in the usual cost, rounded up. For anything else a Bastion charges gold for, pay with one item of the matching [grade](/paradise/barter/).
+
+The best way to get salvage is to go and find it.
 
 ## Ship Events
 

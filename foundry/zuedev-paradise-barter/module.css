@@ -1,0 +1,9 @@
+/* barter: no coins in Paradise */
+body.zuedev-paradise-barter .dnd5e2.sheet :is(section, ul).currency,
+body.zuedev-paradise-barter-player .dnd5e2.sheet .pills-group:has(> .cost) {
+  display: none !important;
+}
+
+select.zuedev-paradise-barter-grade {
+  width: auto;
+}

@@ -1,0 +1,3 @@
+<div class="item-detail item-price {{#unless (zuedevGrade entry)}}empty{{/unless}}" data-column-id="price">
+    {{#if ctx.concealDetails}}—{{else}}<span{{#if (zuedevPrice entry)}} data-tooltip="{{ zuedevPrice entry }}"{{/if}}>{{ zuedevGrade entry }}</span>{{/if}}
+</div>

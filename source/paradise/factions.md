@@ -36,7 +36,7 @@ The companies are ash, but their debts were never cancelled. The Receivers colle
 - **They want:** everything they're owed, and everything your grandparents owed too.
 - **You gain Renown by:** recovering property, finding debtors, and paying on time.
 - **You lose it by:** hiding someone they're looking for, or burning a ledger.
-- **At 10 Renown:** they'll lend you up to 1,000 gp in salvage. They will want it back.
+- **At 10 Renown:** they'll lend you one Rare item to [trade](/paradise/barter/) with. They will want it back.
 
 ## The Last Sky
 
