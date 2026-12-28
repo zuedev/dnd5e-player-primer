@@ -29,3 +29,11 @@ Paradise still runs on D&D 5th Edition, so the usual [📜 Rules](/paradise/rule
 - **[🏴 Factions](/paradise/factions/):** who else is still out there, and what they want.
 
 Where a setting rule and a usual rule disagree, the setting rule wins.
+
+## Last Known Broadcast
+
+Fifteen tracks, no sender. Play them in order, and if you hear a sixteenth, turn it off.
+
+Somebody has been [taking notes](/paradise/last-known-broadcast/).
+
+<iframe title="Paradise playlist on Spotify" src="https://open.spotify.com/embed/playlist/4wU1UGSUwSOunPgCqYL2j6?theme=0" width="100%" height="352" style="border: 0; border-radius: 12px; color-scheme: light" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>

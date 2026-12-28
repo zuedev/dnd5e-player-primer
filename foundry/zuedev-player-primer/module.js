@@ -17,6 +17,8 @@ class PlayerPrimer extends foundry.applications.api.ApplicationV2 {
     const iframe = document.createElement("iframe");
     iframe.src = BASE_URL + PAGES[game.settings.get(ID, "setting")];
     iframe.title = TITLE;
+    // lets players embedded in the primer, such as Spotify, work
+    iframe.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
     return iframe;
   }
 

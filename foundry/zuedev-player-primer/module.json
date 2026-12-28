@@ -2,7 +2,7 @@
   "id": "zuedev-player-primer",
   "title": "zuedev's Player Primer",
   "description": "Opens the live Player Primer in a window inside Foundry.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [{ "name": "zuedev", "url": "https://github.com/zuedev" }],
   "url": "https://github.com/zuedev/dnd5e-player-primer",
   "compatibility": { "minimum": "13" },
