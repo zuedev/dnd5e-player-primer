@@ -37,7 +37,10 @@
       },
       {
         "name": "Setting Rules",
-        "links": [{ "name": "🛡️ Shields", "url": "/paradise/shields/" }]
+        "links": [
+          { "name": "🛡️ Shields", "url": "/paradise/shields/" },
+          { "name": "📡 The Signal", "url": "/paradise/the-signal/" }
+        ]
       }
     ]
   }

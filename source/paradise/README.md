@@ -23,5 +23,6 @@ You play whoever is left. If you're stuck for an idea, start with one of these:
 Paradise still runs on D&D 5th Edition, so the usual [📜 Rules](/paradise/rules/) apply, including the homebrew. On top of those, read:
 
 - **[🛡️ Shields](/paradise/shields/):** what your hit points represent, and how to survive a charge into gunfire.
+- **[📡 The Signal](/paradise/the-signal/):** what spells are, and how your character casts them.
 
 Where a setting rule and a usual rule disagree, the setting rule wins.
