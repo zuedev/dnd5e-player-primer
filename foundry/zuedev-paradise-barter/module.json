@@ -2,12 +2,12 @@
   "id": "zuedev-paradise-barter",
   "title": "Paradise Barter",
   "description": "Replaces gold prices and coins with barter grades in the D&D 5e system, for the Paradise setting.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [{ "name": "zuedev", "url": "https://github.com/zuedev" }],
   "url": "https://github.com/zuedev/dnd5e-player-primer",
   "compatibility": { "minimum": "14" },
   "relationships": {
-    "systems": [{ "id": "dnd5e", "type": "system", "compatibility": { "minimum": "6.2.0" } }]
+    "systems": [{ "id": "dnd5e", "type": "system", "compatibility": { "minimum": "6.1.2" } }]
   },
   "esmodules": ["module.js"],
   "styles": ["module.css"]

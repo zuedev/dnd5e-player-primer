@@ -2,7 +2,7 @@
 
 There's no money in Paradise. This module replaces gold in the D&D 5e system with the grades from the [Barter](https://zuedev.github.io/dnd5e-player-primer/paradise/barter/) rule.
 
-Requires Foundry VTT v14 and version 6.2 or newer of the D&D 5e system. It works on its own, without the Player Primer module.
+Requires Foundry VTT v14 and version 6.1.2 or newer of the D&D 5e system. It works on its own, without the Player Primer module.
 
 ## Install
 
