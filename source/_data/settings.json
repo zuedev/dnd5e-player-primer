@@ -40,7 +40,9 @@
         "links": [
           { "name": "🛡️ Shields", "url": "/paradise/shields/" },
           { "name": "📡 The Signal", "url": "/paradise/the-signal/" },
-          { "name": "🚀 The Ship", "url": "/paradise/the-ship/" }
+          { "name": "🚀 The Ship", "url": "/paradise/the-ship/" },
+          { "name": "🧠 Scores", "url": "/paradise/scores/" },
+          { "name": "🏴 Factions", "url": "/paradise/factions/" }
         ]
       }
     ]
