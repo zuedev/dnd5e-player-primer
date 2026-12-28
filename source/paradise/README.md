@@ -36,6 +36,6 @@ Fifteen tracks, no sender. Play them in order, and if you hear a sixteenth, turn
 
 Somebody has been [taking notes](/paradise/last-known-broadcast/).
 
-<iframe title="Paradise playlist on YouTube" src="https://www.youtube.com/embed/videoseries?list=PLFfRcZsP6R1s" style="display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+**[📻 Listen on YouTube Music](https://music.youtube.com/playlist?list=PLFfRcZsP6R1s)**, or on Spotify here:
 
-Open it in [YouTube Music](https://music.youtube.com/playlist?list=PLFfRcZsP6R1s), or listen on [Spotify](https://open.spotify.com/playlist/4wU1UGSUwSOunPgCqYL2j6) instead.
+<iframe title="Paradise playlist on Spotify" src="https://open.spotify.com/embed/playlist/4wU1UGSUwSOunPgCqYL2j6?theme=0" width="100%" height="352" style="border: 0; border-radius: 12px; color-scheme: light" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
