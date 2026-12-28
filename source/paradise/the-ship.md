@@ -18,8 +18,89 @@ Instead of each having a separate Bastion, every player owns a **section** of th
 | 5      | You get your section working and choose your first special facilities         |
 | 9+     | You gain more special facilities at the usual levels                         |
 
-- **The ship can't land.** She's too big and too fragile, so jobs mean going out on foot or by shuttle.
+- **The ship can't land.** She's too big and too fragile, so jobs mean taking a smaller craft from the [hangar](#hangar).
 - **Hirelings are crew:** thawed sleepers, rescued survivors, or a maintenance robot with opinions. Give them names.
+
+<h2 id="hangar">Hangar</h2>
+
+The ship can carry other vehicles, **including other ships**. She has **2 bays**, and starts with a battered shuttle in one of them.
+
+| Vehicle                                       | Space it takes  |
+| --------------------------------------------- | --------------- |
+| Small: bikes, rovers, cargo loaders           | Up to 4 per bay |
+| Medium: shuttles, trucks, fighters            | 1 bay           |
+| Large: another ship, such as a scout or a tug | 2 bays          |
+
+- **Carried ships aren't Bastions.** They have no sections, orders, or events of their own.
+- **If it doesn't fit, it doesn't come.** You can tow one extra vehicle, but anyone can see it, and anyone can take it.
+
+## Specialisations
+
+As the party levels up, you can specialise the ship. **Specialisations stack**, and so do their catches. Choose each one together.
+
+| Party level | Specialisations | Cost of the new one      |
+| :---------: | :-------------: | ------------------------ |
+|      5      |        1        | Free                     |
+|      7      |        2        | Salvage worth 1,000 gp   |
+|      9      |        3        | Salvage worth 2,000 gp   |
+|     11      |        4        | Salvage worth 3,000 gp   |
+|     13      |        5        | Salvage worth 4,000 gp   |
+|     15      |        6        | Salvage worth 5,000 gp   |
+|     17      |       All       | [Mothership](#mothership) |
+
+The level is the earliest you can add it. You can always wait, and save up.
+
+### Carrier
+
+_She doesn't fight. She brings things that do._
+
+- **Benefit:** she gains 4 more bays, and every vehicle on board is fully repaired at the end of each Bastion turn.
+- **Catch:** each Bastion turn costs one extra power cell.
+
+### Battleship
+
+_Mostly gun, with some corridors._
+
+- **Benefit:** once per Bastion turn, you can call in her main guns by radio as an action, if she's overhead and your target is out in the open. At the start of your next turn, each creature within 20 feet of a point you can see makes a DC 15 Dexterity saving throw, taking 8d6 force damage on a failure or half as much on a success. This increases by 2d6 at levels 9, 13, and 17.
+- **Catch:** the guns fill one of her bays, and each shot costs one power cell.
+
+### Salvager
+
+_Cutters, cranes, and no questions._
+
+- **Benefit:** salvage you bring back from wrecks and ruins is worth a quarter more.
+- **Catch:** everyone knows you're carrying something. A ship event roll of 3 is also Boarders.
+
+### Listener
+
+_All antennae. She hears everything, and it's mutual._
+
+- **Benefit:** roll twice for ship events and choose which one happens.
+- **Catch:** while you're aboard, [Feedback](/paradise/the-signal/#feedback) happens on a 1 or 2.
+
+### Ark
+
+_Row after row of sleepers, and a very good medical bay._
+
+- **Benefit:** a long rest on board removes one extra level of exhaustion and cures one lasting injury or disease.
+- **Catch:** if you can't pay for power on a Bastion turn, a sleeper doesn't wake up. The DM decides who.
+
+### Ghost
+
+_Lights off, engines cold, no name on the hull._
+
+- **Benefit:** Boarders never find you. Treat that ship event as Quiet.
+- **Catch:** neither does anyone else. Treat Distress call and Trader as Quiet too.
+
+<h3 id="mothership">Mothership</h3>
+
+_There are stories about ships like this. Now there's one about yours._
+
+Once the party is level 17 and the ship has all six specialisations, she becomes a Mothership at the end of your next Bastion turn.
+
+- **Every benefit, no catches.** She keeps all six benefits and loses every catch.
+- **Room for a fleet.** She has 12 bays, and each ship she carries can have one specialisation of its own, except Carrier.
+- **Everyone knows her name.** People will cross dead space to join you, beg from you, or take her. She's the closest thing to Paradise most of them will ever see.
 
 ## Facilities
 
