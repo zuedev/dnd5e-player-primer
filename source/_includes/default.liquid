@@ -336,6 +336,12 @@
     </nav>
     <main>{{ content }}</main>
   </body>
+  <!-- when embedded (e.g. in Foundry), open external links in a new tab as most sites refuse to load in an iframe -->
+  <script>
+    if (window.self !== window.top)
+      for (const link of document.links)
+        if (link.origin !== location.origin) link.target = "_blank";
+  </script>
   <!-- render mermaid diagrams -->
   <script type="module">
     import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs";
